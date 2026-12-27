@@ -1,0 +1,33 @@
+{
+ "n": 5099,
+ "name": "Comics Atlas",
+ "function": "trilingual catalog of the 99 ARA 50xx Animation, Comics & Illustration agents with search and theme/role filters",
+ "palette": "#ff70a6",
+ "layout": "panel",
+ "port": 50990,
+ "defaults": [
+  99.0,
+  99.0,
+  20.0,
+  5.0
+ ],
+ "result": [
+  0.0,
+  0.0,
+  99.0,
+  100.0
+ ],
+ "inputs": [
+  "Agents in the catalog",
+  "Agents catalogued",
+  "Agents reviewed per pass",
+  "Review passes planned"
+ ],
+ "outputs": [
+  "Agents still to catalogue",
+  "Needed per pass",
+  "Projected catalogued",
+  "Catalogued share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"22\" width=\"40\" height=\"52\" rx=\"6\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\"/><rect x=\"64\" y=\"22\" width=\"38\" height=\"30\" rx=\"6\" fill=\"#ff70a6\" opacity=\"0.35\"/><ellipse cx=\"80\" cy=\"80\" rx=\"22\" ry=\"16\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\"/><path d=\"M70 92 l-4 14 16-10\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
